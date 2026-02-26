@@ -1,0 +1,33 @@
+# Firebase & Environment Secrets
+firebase-adminsdk*.json
+*.env
+.env.*
+
+# Local configuration files
+android/local.properties
+ios/Runner/GoogleService-Info.plist
+**/GoogleService-Info.plist
+
+# Flutter build & generated folders (extra safety)
+**/build/
+.dart_tool/
+.packages
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Gradle cache
+android/.gradle/
+
+# Temporary files
+*.tmp
+*.temp
